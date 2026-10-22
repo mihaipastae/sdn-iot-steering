@@ -13,4 +13,4 @@ Contains the Mininet network topology script that builds the virtual switches, h
 ## How to Launch the Topology
 ```bash
 sudo mn -c
-sudo mn --custom topo/wan_topology.py --topo wan_topo --switch ovsk,protocols=OpenFlow13 --controller remote,ip=127.0.0.1,port=6653 --arp
+sudo mn --custom topo/wan_topology.py --topo wan_topo --switch ovsk,protocols=OpenFlow13 --controller remote,ip=127.0.0.1,port=6653 --mac
